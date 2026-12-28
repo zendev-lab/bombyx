@@ -126,7 +126,7 @@ overrides:
   "express-rate-limit>ip-address": "10.7.5"
   "hono": "4.13.14"
   "@modelcontextprotocol/sdk>@hono/node-server": "2.1.5"
-  "@sveltejs/kit>cookie": "0.7.2"
+  "@sveltejs/kit>cookie": "2.0.2"
   "miniflare>undici": "8.12.3"
   "postcss": "8.5.31"
   "ajv>fast-uri": "4.2.3"
